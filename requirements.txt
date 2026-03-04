@@ -1,0 +1,9 @@
+torch
+transformers
+tqdm
+matplotlib
+numpy
+requests
+umap-learn
+scikit-learn
+nltk
